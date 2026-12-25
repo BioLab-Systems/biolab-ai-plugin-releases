@@ -10,11 +10,34 @@ Choose the ZIP for your app. Each link downloads the plugin directly from GitHub
 
 Downloads are public. To access a project, sign in to BioLab.run from the plugin and approve its permissions. Start with read-only access to one project.
 
+## Install from the marketplace
+
+This repository is also a plugin marketplace, so a coding agent installs BioLab.run with two commands and no download.
+
+**Claude Code**
+
+```sh
+claude plugin marketplace add BioLab-Systems/biolab-ai-plugin-releases
+claude plugin install biolab-run@biolab-run
+```
+
+Then run `/mcp`, choose **biolab-run** and select **Authenticate**. Sign-in happens on BioLab.run in your browser.
+
+**Codex**
+
+```sh
+codex plugin marketplace add BioLab-Systems/biolab-ai-plugin-releases
+```
+
+Then install **BioLab.run** from the plugin list and sign in when asked.
+
+The marketplace serves the same files as the ZIPs below: `plugins/claude` is Claude 0.3.6 and `plugins/openai` is ChatGPT 0.4.0, unpacked. Neither holds a key or runs code on your computer; each adds one remote connection, `https://biolab.run/mcp/chat`, and its skills.
+
 ## Installation
 
 **ChatGPT** — On the ChatGPT website, open **Plugins → Add ZIP file** where available. Select the ZIP without extracting it.
 
-**Claude** — In Claude, choose **Plugins → Add → Upload plugin** where available. For Claude Code, run `claude --plugin-dir biolab-run-claude.zip` from the download folder, then use `/mcp` to authenticate. The private marketplace instructions in the bundled README apply to repository collaborators only.
+**Claude** — In Claude, choose **Plugins → Add → Upload plugin** where available. For Claude Code, run `claude --plugin-dir biolab-run-claude.zip` from the download folder, then use `/mcp` to authenticate. Or use the marketplace above. The private marketplace named in the bundled README is for repository collaborators only.
 
 **Grok Build** — Extract the ZIP. Open **Customize → Import from Disk** in the Grok Build Agents Window where permitted. Select the folder containing `plugin.json`. Grok chat uses a custom MCP connector at `https://biolab.run/mcp/chat` without a plugin ZIP.
 

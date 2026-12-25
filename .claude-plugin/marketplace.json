@@ -1,0 +1,15 @@
+{
+  "name": "biolab-run",
+  "description": "BioLab.run for Claude Code: research projects, pipeline runs and activity through BioLab.run's remote connection, with browser sign-in.",
+  "owner": {
+    "name": "BioLab.run",
+    "email": "hi@biolab.run"
+  },
+  "plugins": [
+    {
+      "name": "biolab-run",
+      "source": "./plugins/claude",
+      "description": "Review BioLab.run research projects, run status and activity. Start read-only with one project and add permissions only when you need them."
+    }
+  ]
+}

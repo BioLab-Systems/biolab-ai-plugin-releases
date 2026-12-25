@@ -1,0 +1,20 @@
+{
+  "name": "biolab-run",
+  "displayName": "BioLab.run",
+  "version": "0.3.6",
+  "description": "Review BioLab.run research projects, run status and activity. Manage access, tables, file metadata and integrations with permissions you choose.",
+  "author": {
+    "name": "hi@biolab.run",
+    "url": "https://biolab.run",
+    "email": "hi@biolab.run"
+  },
+  "homepage": "https://biolab.run",
+  "keywords": [
+    "laboratory",
+    "genomics",
+    "research",
+    "operations"
+  ],
+  "privacyPolicyUrl": "https://biolab.run/legal/privacy",
+  "icon": "./.claude-plugin/icon.png"
+}

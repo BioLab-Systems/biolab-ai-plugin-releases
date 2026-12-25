@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "biolab-run": {
+      "type": "http",
+      "url": "https://biolab.run/mcp/chat"
+    }
+  }
+}
